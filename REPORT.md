@@ -18,7 +18,6 @@ Sequential, OpenMP and MPI implementations
 | Toka El Sayed | 23P0044 |
 | Jana Mohamed | 23P0050 |
 | Carol Eid | 23P0333 |
-| Lujayn Mohamed | 23P0187 |
 
 December 2026
 
