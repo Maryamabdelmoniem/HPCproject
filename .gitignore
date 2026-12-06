@@ -1,0 +1,14 @@
+# build outputs
+bin/
+build/
+*.obj
+*.exe
+*.pdb
+
+# program outputs and large generated benchmark datasets
+out/
+data/bench_*/
+data/bench_*_true_background.png
+results/tmp_out/
+
+__pycache__/
