@@ -147,6 +147,29 @@ works for any P, including P > M; ranks with no frames contribute zeros.
 
 ## 3. Input and output
 
+### 3.1 Sample runs
+
+The three programs run on the same input: 60 frames of 640×480 with TH = 40. All three report the
+same foreground ratio (9.02%) and write identical images.
+
+**Sequential:**
+
+![sequential run](results/screenshots/run_seq.png)
+
+**OpenMP, 8 threads:**
+
+![OpenMP run](results/screenshots/run_omp.png)
+
+**MPI, 4 processes:**
+
+![MPI run](results/screenshots/run_mpi.png)
+
+These single runs include writing all 61 output PNGs ("save"), which the parallel versions also
+split across workers. On this small input the total time drops from 1.21 s (sequential) to
+0.23 s (OpenMP) and 0.27 s (MPI). Section 4 gives the systematic timing comparison.
+
+### 3.2 Output images
+
 ![input and output](results/fig_input_output.png)
 
 The figure shows a 640×480, 60-frame stream with TH = 40. The estimated background contains faint
